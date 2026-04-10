@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5df57211704023b4abd5ce2665837098, type: 3}
+  m_Name: Node_01
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  characterName: "\u8001\u6751\u957F"
+  characterSprite: {fileID: 6448916433850751711, guid: 56f8129466578c34c8282461d3a3429e, type: 3}
+  content: "\u52C7\u6562\u7684\u5B69\u5B50\uFF0C\u4F60\u51C6\u5907\u597D\u51FA\u53D1\u4E86\u5417\uFF1F"
+  backgroundSprite: {fileID: 4136900401582121338, guid: 37ea64aacd8b7d94eb332237d3e959bc, type: 3}
+  choices:
+  - text: "\u8FD8\u6CA1\u6709"
+    nextNode: {fileID: 11400000, guid: d407a54d44938d843a4bc433dd0ad475, type: 2}
+    customEvent:
+      m_PersistentCalls:
+        m_Calls: []
+  - text: "\u51C6\u5907\u597D\u4E86"
+    nextNode: {fileID: 11400000, guid: 72319761165de1b489df85fa9db6d3ef, type: 2}
+    customEvent:
+      m_PersistentCalls:
+        m_Calls: []
